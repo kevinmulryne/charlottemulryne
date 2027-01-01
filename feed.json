@@ -1,0 +1,27 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "Charlotte Mulryne",
+    "description": "",
+    "home_page_url": "https://kevinmulryne.github.io/charlottemulryne",
+    "feed_url": "https://kevinmulryne.github.io/charlottemulryne/feed.json",
+    "user_comment": "",
+    "author": {
+        "name": "charlotte_admin"
+    },
+    "items": [
+        {
+            "id": "https://kevinmulryne.github.io/charlottemulryne/hello-world/",
+            "url": "https://kevinmulryne.github.io/charlottemulryne/hello-world/",
+            "title": "Hello world!",
+            "summary": "Welcome to WordPress. This is your first post. Edit or delete it, then start writing!",
+            "content_html": "\n<p>Welcome to WordPress. This is your first post. Edit or delete it, then start writing!</p>\n",
+            "author": {
+                "name": "charlotte_admin"
+            },
+            "tags": [
+            ],
+            "date_published": "2019-05-07T20:54:08+01:00",
+            "date_modified": "2019-05-07T20:54:08+01:00"
+        }
+    ]
+}
